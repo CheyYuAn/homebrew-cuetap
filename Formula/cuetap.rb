@@ -1,8 +1,8 @@
 class Cuetap < Formula
   desc "Typo-free typing for live demos, talks and screencasts"
   homepage "https://github.com/CheyYuAn/CueTap"
-  url "https://github.com/CheyYuAn/CueTap/releases/download/v0.5.0/cuetap-0.5.0-macos.tar.gz"
-  sha256 "90c798bc06aef1c72b5fc504ebcd5f3820f00e3380eaee714aa722878a09239e"
+  url "https://github.com/CheyYuAn/CueTap/releases/download/v0.5.1/cuetap-0.5.1-macos.tar.gz"
+  sha256 "3cffc48c8ed48e6af09df31ef09ec21f8c65a33d1593346fbe9902c50d744977"
   license "MIT"
 
   depends_on :macos
