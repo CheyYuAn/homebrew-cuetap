@@ -14,16 +14,15 @@ class Cuetap < Formula
 
   def caveats
     <<~EOS
-      CueTap needs two permissions before it can intercept or emit keystrokes.
-      Grant them in System Settings under Privacy & Security, to whatever
-      launches cuetap (Terminal, if you start it there):
+      Run `cuetap start`, click the icon in the menu bar and follow the
+      numbered steps. CueTap needs two permissions, granted to whatever
+      launches it (Terminal, if you start it there):
 
-        Accessibility
         Input Monitoring
+        Accessibility
 
-      CueTap is signed ad-hoc, and that signature changes with every release,
-      so macOS treats each upgrade as a different program. After upgrading,
-      grant both permissions again. Run `cuetap doctor` to confirm.
+      Coming from a version before 0.6.0, grant both once more. From 0.6.0 on
+      the signature stays the same and the permissions survive upgrades.
 
       Requires macOS 26.3 or later.
     EOS
